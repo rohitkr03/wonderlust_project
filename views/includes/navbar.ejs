@@ -1,0 +1,66 @@
+
+<style>
+    .search-btn {
+        background: #fe424d;
+        color: white;
+        padding: 0rem 1rem 0rem 1rem;
+        margin-top: 0.9rem;
+        margin-left: 0.5rem;
+        border-radius: 25px;
+    }
+
+    .search-btn:hover{
+        background: #fe424d;
+        color: white;
+    }
+
+    .search-btn i {
+        display: inline;
+    }
+
+    .search-inp {
+        border-radius: 25px;
+        height: 1.8rem;
+        margin-top: 0.8rem;
+        padding: 0.5rem 3rem 0.5rem 3rem;
+        font-size: 16px;
+    }
+</style>
+
+
+<nav class="navbar navbar-expand-md bg-body-light border-bottom sticky-top">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/listings"><i class="fa-solid fa-compass"></i></a>
+        <button style="background-color: #fe424d; color: white;" class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav">
+
+                <a class="nav-link" href="/listings">Explore</a>
+
+            </div>
+            <div class="navbar-nav ms-auto">
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2 search-inp" type="search" placeholder="Search destination" />
+                    <button class="btn search-btn" type="submit"><i class="fa-solid fa-magnifying-glass"></i>Search</button>
+                </form>
+
+            </div>
+            <div class="navbar-nav ms-auto">
+                <% if (!currUser) { %>
+                    <a class="nav-link" href="/listings/new">Airbnb your home</a>
+                    <a class="nav-link btn btn-outline-success me-2" href="/signup"><b>Sign up</b></a>
+                    <a class="nav-link btn btn-outline-success" href="/login"><b>Log in</b></a>
+                    <% } %>
+
+                        <% if(currUser){ %>
+                              <a class="nav-link" href="/listings/new">Airbnb your home</a>
+                            <a class="nav-link btn btn-outline-danger" href="/logout">Log out</a>
+                         <% } %>
+
+            </div>
+        </div>
+    </div>
+</nav>

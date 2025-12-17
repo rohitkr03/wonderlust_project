@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital@0;1&family=Quicksand:wght@300..700&display=swap');
+
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+  
+}
+
+.container{
+    flex: 1;
+}
+/* navbar */
+
+.navbar{
+    height: 4rem;
+    background-color: white;
+}
+
+.fa-compass{
+    color: #fe424d;
+    font-size: 2rem;
+}
+
+.nav-link{
+    color: black;
+}
+
+/* footer */
+.footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+    height: 8rem;
+    background-color: rgb(244, 244, 243);
+    text-align: center;
+}
+
+.foot-link a{
+    text-decoration: none;
+    color: black !important;
+    padding: 2px 5px;
+}
+
+.foot-link a:hover{
+    text-decoration: underline;
+}
+
+.foot-social , .company ,.foot-link{
+     width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foot-social  i{
+    color: #fe424d;
+     margin-right: 1.5rem;
+    font-size: 1.2rem;
+}
+
+/* new form */
+
+.new-h2{
+    text-align: center;
+    margin-top: 0.5rem;
+    text-decoration: underline;
+}
+
+.btn{
+    margin-bottom: 1rem;
+}
+
+
+.btns{
+    display: flex;
+    align-items: space-evenly;
+}
+.btns .btn{
+    color: black !important;
+    text-decoration: none;
+
+}
+
+/* show img */
+.show-card{
+    border: none !important;
+    margin-bottom: 2rem;
+}
+.card-img-top{
+    height: 30vh;
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+    
+}
+.card-body{
+    padding: 0 !important;
+}
+
+.card-text p{
+    font-weight: 400;
+}
+.listing-card{
+    color: black;
+    text-decoration: none;
+}
+
+.listing-card:hover{
+    text-decoration: none;
+    color: black;
+}
+.card-img-overlay{
+    opacity: 0;
+}
+.card-img-overlay:hover{
+    opacity: 0.2;
+    background-color: white;
+}
+
+/* reviews */
+
+.card-header{
+    text-align: center;
+}
