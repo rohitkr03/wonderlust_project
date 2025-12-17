@@ -95,12 +95,12 @@ passport.serializeUser(user.serializeUser());
 passport.deserializeUser(user.deserializeUser());
 
 
-
+/*
 app.get("/", (req, res) => {
   res.send("working root");
 });
 
-
+*/
 
 app.use((req, res, next) => {
   res.locals.success = req.flash("success");
